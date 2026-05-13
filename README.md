@@ -2,53 +2,62 @@
 Interview Chatbot developed with 365 Careers LLM Engineering Course
 # 💬 AI Interviewer Chatbot
 
-Este projeto é um simulador de entrevistas de emprego baseado em Inteligência Artificial, desenvolvido para proporcionar uma experiência realista de preparação para processos seletivos. O chatbot assume o papel de um executivo de RH, conduzindo entrevistas personalizadas e fornecendo feedback técnico e comportamental.
+This project is an AI-based job interview simulator, developed to provide a realistic experience in preparing for selection processes. The chatbot takes on the role of an HR executive, conducting personalized interviews and providing technical and behavioral feedback.
 
-> **Nota Acadêmica**: Este projeto foi desenvolvido como parte prática do curso **LLM Engineering** da plataforma **365 Careers**.
+> **Academic Note**: This project was developed as a practical part of the **LLM Engineering** course on the **365 Careers** platform.
 
-## 🚀 Funcionalidades
+## 🚀 Features
 
-*   **Customização de Perfil**: Coleta dinâmica de nome, experiência e habilidades técnicas do candidato.
-*   **Contexto Corporativo**: Simula entrevistas para empresas líderes de mercado (Amazon, Meta, Spotify, etc.) em diferentes níveis de senioridade (Junior, Mid-level, Senior).
-*   **Interatividade via LLM**: Utiliza o modelo `gpt-4o` da OpenAI para gerar perguntas dinâmicas baseadas no histórico do usuário.
-*   **Loop de Feedback**: Ao final de 5 interações, o sistema gera uma pontuação de 1 a 10 e uma análise detalhada da performance.
-*   **Gerenciamento de Sessão**: Implementação robusta utilizando `st.session_state` para manter a persistência do chat e do formulário.
+* **Profile Customization**: Dynamically collects the candidate's name, experience, and technical skills.
 
-## 🛠️ Tecnologias Utilizadas
+* **Corporate Context**: Simulates interviews for leading companies (Amazon, Meta, Spotify, etc.) at different seniority levels (Junior, Mid-level, Senior).
 
-*   **Python**: Linguagem base do projeto.
-*   **Streamlit**: Framework principal para a interface de usuário (UI).
-*   **OpenAI API (GPT-4o)**: Motor de inteligência artificial para o chat e avaliação de feedback.
-*   **Streamlit JS Eval**: Integração com JavaScript para gerenciamento de reinício da aplicação.
+* **Interactivity via LLM**: Uses the OpenAI `gpt-4o` model to generate dynamic questions based on the user's history.
 
-## 📋 Pré-requisitos
+* **Feedback Loop**: After 5 interactions, the system generates a score from 1 to 10 and a detailed performance analysis.
 
-Você precisará de uma chave de API da OpenAI para executar este projeto.
+* **Session Management**: Robust implementation using `st.session_state` to maintain chat and form persistence.
 
-1.  Clone este repositório:
-    ```bash
-    git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-    
-Instale as dependências necessárias:
+## 🛠️ Technologies Used
+
+* **Python**: Base language of the project.
+
+* **Streamlit**: Main framework for the user interface (UI).
+
+* **OpenAI API (GPT-40)**: Artificial intelligence engine for chat and feedback evaluation.
+
+* **Streamlit JS Eval**: Integration with JavaScript for application restart management.
+
+## 📋 Prerequisites
+
+You will need an OpenAI API key to run this project.
+
+1. Clone this repository:
+
+``bash
+
+git clone [https://github.com/your-username/your-repository.git](https://github.com/your-username/your-repository.git)
+
+Install the necessary dependencies:
 
 Bash
 pip install streamlit openai streamlit-js-eval
 
+## ⚙️ Security Configuration
 
-## ⚙️ Configuração de Segurança
-
-Este projeto utiliza o sistema de segredos do Streamlit para proteger a chave da API. Crie um arquivo `secrets.toml` dentro de uma pasta chamada `.streamlit/` na raiz do seu projeto:
+This project uses Streamlit's secrets system to protect the API key. Create a `secrets.toml` file inside a folder called `.streamlit/` in the root of your project:
 
 ```toml
 # .streamlit/secrets.toml
-OPENAI_API_KEY = "sua_chave_da_openai_aqui"
-Importante: O arquivo .streamlit/secrets.toml deve estar listado no seu .gitignore para evitar o vazamento de credenciais em repositórios públicos.
+OPENAI_API_KEY = "your_openai_key_here"
 
-🏃 Como Executar
-Para iniciar o chatbot localmente, execute o seguinte comando no terminal:
+Important: The .streamlit/secrets.toml file must be listed in your .gitignore to prevent credential leaks in public repositories.
 
-Bash
-streamlit run app.py
-Desenvolvido por Thiago
+🏃 How to Run
+To start the chatbot locally, run the following command in the terminal:
 
-Foco em Engenharia de Dados, MLOps e Desenvolvimento com Rust.
+Bash: streamlit run app.py
+
+Developed by Thiago
+
+Focus on Data Engineering, MLOps, and Rust Development.
